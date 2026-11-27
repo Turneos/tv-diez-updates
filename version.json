@@ -1,6 +1,1 @@
-{
-  "versionCode": 300,
-  "versionName": "3.0.0",
-  "apkUrl": "https://github.com/Turneos/tv-diez-updates/releases/download/v3.0.0/TVDiez-V3.apk",
-  "notes": "Correccion del protocolo del portal (clave, hosts, version) y autoactualizacion en segundo plano."
-}
+{"versionCode": 310, "versionName": "3.1.0", "apkUrl": "https://github.com/Turneos/tv-diez-updates/releases/download/v3.1.0/TVDiez-V3.1.0.apk", "notes": "Ajustes: version, estado del servicio y buscar actualizaciones."}
