@@ -1,10 +1,1 @@
-{
-  "version": "3.2.0",
-  "name": "TV Diez (webOS)",
-  "minWebos": "1.0.0",
-  "ipkUrl": "https://github.com/Turneos/tv-diez-updates/releases/download/webos-v3.2.0/TVDiez-webOS-v3.2.0.ipk",
-  "sha256": "60acf39e59da4e82f23f51b0105f379c065c86531b792f1d224370c1e8249d77",
-  "changelog": "Interfaz nueva igual a la de Android/VIDAA: splash, barra lateral, catalogo, detalle, TV en vivo y reproductor con el mismo diseno. Protocolo del portal y canal de actualizacion propio sin cambios.",
-  "releaseDate": "2026-11-27",
-  "releasedAt": "2026-11-27T05:00:00Z"
-}
+{"version": "3.2.1", "name": "TV Diez (webOS)", "minWebos": "1.0.0", "ipkUrl": "https://github.com/Turneos/tv-diez-updates/releases/download/webos-v3.2.1/TVDiez-webOS-v3.2.1.ipk", "sha256": "7b9d5811dd1eb44e7efc23ec4d46f573373ce3b41fb3439e924557385d185428", "notes": "Corrige el detalle de series: la lista de episodios ahora hace scroll al bajar con el mando.", "changelog": "Corrige el detalle de series: la lista de episodios ahora hace scroll al bajar con el mando.", "releaseDate": "2026-11-27"
