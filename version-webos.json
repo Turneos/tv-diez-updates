@@ -1,6 +1,10 @@
 {
-  "version": "1.0.0",
-  "ipkUrl": "https://github.com/Turneos/tv-diez-updates/releases/download/webos-v1.0.0/TVDiez-webOS-v1.0.0.ipk",
-  "changelog": "Version inicial de TV Diez para webOS: protocolo del portal actualizado y autoactualizacion en segundo plano.",
-  "releaseDate": "2026-11-26"
+  "version": "3.1.85",
+  "name": "TV Diez (webOS)",
+  "minWebos": "1.0.0",
+  "ipkUrl": "https://github.com/Turneos/tv-diez-updates/releases/download/webos-v3.1.85/com.webosflux.xuptertv.fidelity_3.1.85_all.ipk",
+  "sha256": "7e999f994bf284d38df5b95e74f90f97a1c01b9ee107e13263312844dede2427",
+  "changelog": "Correccion de protocolo del portal (clave 3DES, hosts, version) y canal de actualizacion propio de TV Diez.",
+  "releaseDate": "2026-11-27",
+  "releasedAt": "2026-11-27T04:26:09Z"
 }
