@@ -1,1 +1,2 @@
 {"version": "3.2.1", "name": "TV Diez (webOS)", "minWebos": "1.0.0", "ipkUrl": "https://github.com/Turneos/tv-diez-updates/releases/download/webos-v3.2.1/TVDiez-webOS-v3.2.1.ipk", "sha256": "7b9d5811dd1eb44e7efc23ec4d46f573373ce3b41fb3439e924557385d185428", "notes": "Corrige el detalle de series: la lista de episodios ahora hace scroll al bajar con el mando.", "changelog": "Corrige el detalle de series: la lista de episodios ahora hace scroll al bajar con el mando.", "releaseDate": "2026-11-27"
+}
