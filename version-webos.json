@@ -1,10 +1,10 @@
 {
-  "version": "3.1.85",
+  "version": "3.2.0",
   "name": "TV Diez (webOS)",
   "minWebos": "1.0.0",
-  "ipkUrl": "https://github.com/Turneos/tv-diez-updates/releases/download/webos-v3.1.85/TVDiez-webOS-v3.1.85.ipk",
-  "sha256": "7e999f994bf284d38df5b95e74f90f97a1c01b9ee107e13263312844dede2427",
-  "changelog": "Correccion de protocolo del portal (clave 3DES, hosts, version) y canal de actualizacion propio de TV Diez.",
+  "ipkUrl": "https://github.com/Turneos/tv-diez-updates/releases/download/webos-v3.2.0/TVDiez-webOS-v3.2.0.ipk",
+  "sha256": "60acf39e59da4e82f23f51b0105f379c065c86531b792f1d224370c1e8249d77",
+  "changelog": "Interfaz nueva igual a la de Android/VIDAA: splash, barra lateral, catalogo, detalle, TV en vivo y reproductor con el mismo diseno. Protocolo del portal y canal de actualizacion propio sin cambios.",
   "releaseDate": "2026-11-27",
-  "releasedAt": "2026-11-27T04:26:09Z"
+  "releasedAt": "2026-11-27T05:00:00Z"
 }
