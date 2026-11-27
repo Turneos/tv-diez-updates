@@ -1,0 +1,6 @@
+{
+  "version": "1.0.0",
+  "ipkUrl": "https://github.com/Turneos/tv-diez-updates/releases/download/webos-v1.0.0/TVDiez-webOS-v1.0.0.ipk",
+  "changelog": "Version inicial de TV Diez para webOS: protocolo del portal actualizado y autoactualizacion en segundo plano.",
+  "releaseDate": "2026-11-26"
+}
