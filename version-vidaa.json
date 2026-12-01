@@ -1,8 +1,8 @@
 {
-  "versionCode": 121,
-  "versionName": "1.2.1",
-  "apkUrl": "https://github.com/Turneos/tv-diez-updates/releases/download/vidaa-v1.2.1/TVDiez-VIDAA-Server-1.2.1.apk",
-  "notes": "Agrega un registro de diagnóstico (botón Ver registro) para encontrar por qué el TV no reproduce.",
+  "versionCode": 122,
+  "versionName": "1.2.2",
+  "apkUrl": "https://github.com/Turneos/tv-diez-updates/releases/download/vidaa-v1.2.2/TVDiez-VIDAA-Server-1.2.2.apk",
+  "notes": "El video HEVC (H.265) se convierte a H.264 con el codificador del celular para que el TV lo pueda reproducir.",
   "uiVersion": 1,
   "uiUrl": "",
   "uiSha256": "",
