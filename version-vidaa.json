@@ -1,8 +1,8 @@
 {
-  "versionCode": 124,
-  "versionName": "1.2.4",
-  "apkUrl": "https://github.com/Turneos/tv-diez-updates/releases/download/vidaa-v1.2.4/TVDiez-VIDAA-Server-1.2.4.apk",
-  "notes": "Video HEVC: se convierte primero a H.264 y el reproductor del TV cambia solo de modo si no hay imagen.",
+  "versionCode": 125,
+  "versionName": "1.2.5",
+  "apkUrl": "https://github.com/Turneos/tv-diez-updates/releases/download/vidaa-v1.2.5/TVDiez-VIDAA-Server-1.2.5.apk",
+  "notes": "Video: H.264 480p/720p con el codificador del celular, copia HEVC como último recurso y registro con más datos del TV.",
   "uiVersion": 1,
   "uiUrl": "",
   "uiSha256": "",
