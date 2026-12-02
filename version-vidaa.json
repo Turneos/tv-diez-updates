@@ -1,8 +1,8 @@
 {
-  "versionCode": 126,
-  "versionName": "1.2.6",
-  "apkUrl": "https://github.com/Turneos/tv-diez-updates/releases/download/vidaa-v1.2.6/TVDiez-VIDAA-Server-1.2.6.apk",
-  "notes": "Arregla el video en el TV: H.264 con cabecera correcta, conversión por software openh264 y recuerda el modo que funciona.",
+  "versionCode": 127,
+  "versionName": "1.2.7",
+  "apkUrl": "https://github.com/Turneos/tv-diez-updates/releases/download/vidaa-v1.2.7/TVDiez-VIDAA-Server-1.2.7.apk",
+  "notes": "Audio alineado a 48 kHz, video a ritmo constante y entrega igual que el servidor del Mac.",
   "uiVersion": 1,
   "uiUrl": "",
   "uiSha256": "",
