@@ -2,9 +2,9 @@
   "versionCode": 131,
   "versionName": "1.3.1",
   "apkUrl": "https://github.com/Turneos/tv-diez-updates/releases/download/vidaa-v1.3.1/TVDiez-VIDAA-Server-1.3.1.apk",
-  "notes": "Pantalla del TV: corrige el contador de progreso, permite adelantar y guarda donde ibas viendo.",
-  "uiVersion": 12,
-  "uiUrl": "https://github.com/Turneos/tv-diez-updates/releases/download/vidaa-ui-12/TVDiez-VIDAA-UI-12.zip",
-  "uiSha256": "4701ea8a6eb2fda7b058ad10b4c5d07a1af2e7f25a936caf22ecb11a54383ae3",
+  "notes": "Pantalla del TV: navegacion libre en el reproductor, contador de progreso corregido, adelantar y guardar donde ibas.",
+  "uiVersion": 13,
+  "uiUrl": "https://github.com/Turneos/tv-diez-updates/releases/download/vidaa-ui-13/TVDiez-VIDAA-UI-13.zip",
+  "uiSha256": "8b8162995617a0b75577f146fd275ab62054d70e5f12d7f325d0c612f1167a6f",
   "uiMinApp": 110
 }
