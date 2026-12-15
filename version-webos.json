@@ -1,1 +1,15 @@
-{"version":"4.2.36","name":"TV Diez (webOS)","minWebos":"1.0.0","ipkUrl":"https://github.com/Turneos/tv-diez-updates/releases/download/webos-v4.2.36/TVDiez-webOS-v4.2.36.ipk","sha256":"a4a6f210a9c977e90ea24c80698ae0f74f3bfa206fc0bc441f39b3c7b4dab2e0","notes":"Arregla la demora al abrir: si un servidor del portal no responde, se prueba el siguiente a los pocos segundos y se recuerda el que funciona.","changelog":"Arregla la demora al abrir: si un servidor del portal no responde, se prueba el siguiente a los pocos segundos y se recuerda el que funciona.","releaseDate":"2026-12-15"}
+{
+  "version": "4.2.37",
+  "name": "TV Diez (webOS)",
+  "minWebos": "1.0.0",
+  "ipkUrl": "https://github.com/Turneos/tv-diez-updates/releases/download/webos-v4.2.37/TVDiez-webOS-v4.2.37.ipk",
+  "sha256": "8b50ac53f63be437f9c7127132cd9920777cecdb83d4c3bfd394c5f59a23d980",
+  "notes": "Pantalla de series rediseñada y más rápida: abre al instante, las temporadas cambian sin recargar y el banner carga con fundido.",
+  "changelog": [
+    "Series: copia local para abrir al instante",
+    "Temporadas: cambian sin recargar la pantalla y se precargan las vecinas",
+    "Banner con fundido, episodios en una sola fila con su descripción",
+    "Corrige un tiempo de espera de la app"
+  ],
+  "releaseDate": "2026-12-15"
+}
