@@ -1,16 +1,14 @@
 {
-  "version": "4.2.39",
+  "version": "4.2.40",
   "name": "TV Diez (webOS)",
   "minWebos": "1.0.0",
-  "ipkUrl": "https://github.com/Turneos/tv-diez-updates/releases/download/webos-v4.2.39/TVDiez-webOS-v4.2.39.ipk",
-  "sha256": "09f43b3b75aae60194c71781f88d6db550f95d3ae739695d4b6a96b419b10157",
-  "notes": "TV en vivo más rápido y cambio de canal con arriba/abajo en pantalla completa.",
+  "ipkUrl": "https://github.com/Turneos/tv-diez-updates/releases/download/webos-v4.2.40/TVDiez-webOS-v4.2.40.ipk",
+  "sha256": "66b0470c00f1071e2db74a9353d6f7141ea2701b9c047234a74c09e495057e0c",
+  "notes": "TV en vivo rediseñado para televisión y cambio de canal más estable.",
   "changelog": [
-    "TV en vivo: vista previa corregida y carga de canales más rápida",
-    "Cambio de canal en pantalla completa con arriba/abajo, CH+/CH- y números",
-    "Continuar viendo: avanza al siguiente episodio y guarda el avance al salir",
-    "Pantalla de películas recomendadas al terminar una película",
-    "Arranque más rápido tras apagar el televisor"
+    "TV en vivo con diseño para televisión: Recientes y Favoritos de todas las categorías",
+    "Si un canal no carga, reintenta solo y avisa; se puede seguir cambiando de canal",
+    "Corregido el error 409 al abrir canales en vivo"
   ],
   "releaseDate": "2026-12-16"
 }
