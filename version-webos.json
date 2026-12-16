@@ -1,15 +1,15 @@
 {
-  "version": "4.2.37",
+  "version": "4.2.38",
   "name": "TV Diez (webOS)",
   "minWebos": "1.0.0",
-  "ipkUrl": "https://github.com/Turneos/tv-diez-updates/releases/download/webos-v4.2.37/TVDiez-webOS-v4.2.37.ipk",
-  "sha256": "8b50ac53f63be437f9c7127132cd9920777cecdb83d4c3bfd394c5f59a23d980",
-  "notes": "Pantalla de series rediseñada y más rápida: abre al instante, las temporadas cambian sin recargar y el banner carga con fundido.",
+  "ipkUrl": "https://github.com/Turneos/tv-diez-updates/releases/download/webos-v4.2.38/TVDiez-webOS-v4.2.38.ipk",
+  "sha256": "f5d5de15f71c0259c880674bf4d57287bcfcbd25760ade67a9739f4c3bf96cdd",
+  "notes": "Nueva pantalla de conexión al reproducir y arranque del video más rápido.",
   "changelog": [
-    "Series: copia local para abrir al instante",
-    "Temporadas: cambian sin recargar la pantalla y se precargan las vecinas",
-    "Banner con fundido, episodios en una sola fila con su descripción",
-    "Corrige un tiempo de espera de la app"
+    "Pantalla de conexión rediseñada: portada, banner, etapas y aviso si tarda",
+    "Datos del video por adelantado al abrir un contenido",
+    "No se espera al reproductor HLS en películas y series",
+    "Cancelar ya no arranca el video por detrás"
   ],
   "releaseDate": "2026-12-15"
 }
