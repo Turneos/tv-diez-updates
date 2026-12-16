@@ -1,15 +1,16 @@
 {
-  "version": "4.2.38",
+  "version": "4.2.39",
   "name": "TV Diez (webOS)",
   "minWebos": "1.0.0",
-  "ipkUrl": "https://github.com/Turneos/tv-diez-updates/releases/download/webos-v4.2.38/TVDiez-webOS-v4.2.38.ipk",
-  "sha256": "f5d5de15f71c0259c880674bf4d57287bcfcbd25760ade67a9739f4c3bf96cdd",
-  "notes": "Nueva pantalla de conexión al reproducir y arranque del video más rápido.",
+  "ipkUrl": "https://github.com/Turneos/tv-diez-updates/releases/download/webos-v4.2.39/TVDiez-webOS-v4.2.39.ipk",
+  "sha256": "09f43b3b75aae60194c71781f88d6db550f95d3ae739695d4b6a96b419b10157",
+  "notes": "TV en vivo más rápido y cambio de canal con arriba/abajo en pantalla completa.",
   "changelog": [
-    "Pantalla de conexión rediseñada: portada, banner, etapas y aviso si tarda",
-    "Datos del video por adelantado al abrir un contenido",
-    "No se espera al reproductor HLS en películas y series",
-    "Cancelar ya no arranca el video por detrás"
+    "TV en vivo: vista previa corregida y carga de canales más rápida",
+    "Cambio de canal en pantalla completa con arriba/abajo, CH+/CH- y números",
+    "Continuar viendo: avanza al siguiente episodio y guarda el avance al salir",
+    "Pantalla de películas recomendadas al terminar una película",
+    "Arranque más rápido tras apagar el televisor"
   ],
-  "releaseDate": "2026-12-15"
+  "releaseDate": "2026-12-16"
 }
