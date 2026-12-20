@@ -1,14 +1,14 @@
 {
-  "version": "4.2.41",
+  "version": "4.2.42",
   "name": "TV Diez (webOS)",
   "minWebos": "1.0.0",
-  "ipkUrl": "https://github.com/Turneos/tv-diez-updates/releases/download/webos-v4.2.41/TVDiez-webOS-v4.2.41.ipk",
-  "sha256": "5f04aec50bf018d1c3294fddce571762af556e70cf93b87804ba2138e6c4b00a",
-  "notes": "Películas siempre con sus secciones llenas y audio en tu idioma preferido.",
+  "ipkUrl": "https://github.com/Turneos/tv-diez-updates/releases/download/webos-v4.2.42/TVDiez-webOS-v4.2.42.ipk",
+  "sha256": "26b87568ac0f9f9f9a1108dbe4207f542ead8246f6488c653db4e64a71d1ae81",
+  "notes": "El selector de audio del reproductor ofrece también español latino, España, portugués e inglés.",
   "changelog": [
+    "El selector de audio muestra todas las versiones de idioma que tiene el portal, además de las pistas del archivo",
     "Las secciones de Películas ya no aparecen con pocos títulos al abrir la app",
-    "El audio predeterminado (español latino, España, portugués, inglés) se aplica a todas las películas",
-    "El selector de audio del reproductor muestra todas las variantes disponibles y recuerda tu elección"
+    "El audio predeterminado se aplica a todas las películas"
   ],
   "releaseDate": "2026-12-20"
 }
