@@ -1,12 +1,12 @@
 {
-  "version": "4.2.42",
+  "version": "4.2.43",
   "name": "TV Diez (webOS)",
   "minWebos": "1.0.0",
-  "ipkUrl": "https://github.com/Turneos/tv-diez-updates/releases/download/webos-v4.2.42/TVDiez-webOS-v4.2.42.ipk",
-  "sha256": "26b87568ac0f9f9f9a1108dbe4207f542ead8246f6488c653db4e64a71d1ae81",
-  "notes": "El selector de audio del reproductor ofrece también español latino, España, portugués e inglés.",
+  "ipkUrl": "https://github.com/Turneos/tv-diez-updates/releases/download/webos-v4.2.43/TVDiez-webOS-v4.2.43.ipk",
+  "sha256": "5c17863542fb5c3d153b57c61a6903f15077a28546ff58ee20bb67b2f3e19845",
+  "notes": "El selector de audio distingue las pistas del mismo idioma (por ejemplo español latino y España).",
   "changelog": [
-    "El selector de audio muestra todas las versiones de idioma que tiene el portal, además de las pistas del archivo",
+    "El selector de audio distingue las pistas del mismo idioma usando el nombre que trae el archivo",
     "Las secciones de Películas ya no aparecen con pocos títulos al abrir la app",
     "El audio predeterminado se aplica a todas las películas"
   ],
