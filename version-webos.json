@@ -1,14 +1,14 @@
 {
-  "version": "4.2.40",
+  "version": "4.2.41",
   "name": "TV Diez (webOS)",
   "minWebos": "1.0.0",
-  "ipkUrl": "https://github.com/Turneos/tv-diez-updates/releases/download/webos-v4.2.40/TVDiez-webOS-v4.2.40.ipk",
-  "sha256": "66b0470c00f1071e2db74a9353d6f7141ea2701b9c047234a74c09e495057e0c",
-  "notes": "TV en vivo rediseñado para televisión y cambio de canal más estable.",
+  "ipkUrl": "https://github.com/Turneos/tv-diez-updates/releases/download/webos-v4.2.41/TVDiez-webOS-v4.2.41.ipk",
+  "sha256": "5f04aec50bf018d1c3294fddce571762af556e70cf93b87804ba2138e6c4b00a",
+  "notes": "Películas siempre con sus secciones llenas y audio en tu idioma preferido.",
   "changelog": [
-    "TV en vivo con diseño para televisión: Recientes y Favoritos de todas las categorías",
-    "Si un canal no carga, reintenta solo y avisa; se puede seguir cambiando de canal",
-    "Corregido el error 409 al abrir canales en vivo"
+    "Las secciones de Películas ya no aparecen con pocos títulos al abrir la app",
+    "El audio predeterminado (español latino, España, portugués, inglés) se aplica a todas las películas",
+    "El selector de audio del reproductor muestra todas las variantes disponibles y recuerda tu elección"
   ],
-  "releaseDate": "2026-12-16"
+  "releaseDate": "2026-12-20"
 }
